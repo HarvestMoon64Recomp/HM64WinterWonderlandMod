@@ -1,0 +1,518 @@
+{
+    "configuration": {
+        "autoPath": "rt64",
+        "configurationVersion": 3,
+        "defaultOperation": "stream",
+        "defaultShift": "none",
+        "hashVersion": 5
+    },
+    "extraFiles": [],
+    "operationFilters": [],
+    "shiftFilters": [],
+    "textures": [
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "c6dbb8799096badb"
+            },
+            "path": "buildings/farmhouse"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "3a565606aaf72359"
+            },
+            "path": "floral/3a565606aaf72359.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "8e7136947473e60d"
+            },
+            "path": "floral/8e7136947473e60d.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "1d98ce3368831255"
+            },
+            "path": "floral/1d98ce3368831255.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "b3f67329d0cc2da5"
+            },
+            "path": "floral/b3f67329d0cc2da5.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "bb8ab2be2f8b500d"
+            },
+            "path": "floral/3a565606aaf72359.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "1e711a8689a78028"
+            },
+            "path": "floral/b3f67329d0cc2da5.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "d1f95fe5fe3fedc4"
+            },
+            "path": "terrain/snowy"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "e5886cf403dcb43e"
+            },
+            "path": "terrain/stone"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "5fc4169d8778b2dc"
+            },
+            "path": "floral/bush"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "6ab5982de053658f"
+            },
+            "path": "floral/round_bush"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "61ca9bcd099e4c32"
+            },
+            "path": "floral/tree"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "a26ef47f11d7e460"
+            },
+            "path": "floral/8e7136947473e60d.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "73415262d77e6db7"
+            },
+            "path": "floral/1d98ce3368831255.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "638486faa09d815c"
+            },
+            "path": "floral/b3f67329d0cc2da5.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "9a486914b74788dd"
+            },
+            "path": "floral/big_tree"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "b76b1413ad788362"
+            },
+            "path": "floral/big_tree2"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "f6c725b1ca66b84a"
+            },
+            "path": "floral/1d98ce3368831255.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "db1d125572fa5f4e"
+            },
+            "path": "floral/8e7136947473e60d.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "342ca9cbcc3eaf07"
+            },
+            "path": "floral/b3f67329d0cc2da5.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "f47e2d9dc8d9698e"
+            },
+            "path": "floral/3a565606aaf72359.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "e96fedc9e6885fde"
+            },
+            "path": "floral/8e7136947473e60d.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "fc5d0abe46961b8f"
+            },
+            "path": "floral/3a565606aaf72359.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "72e5698d580f0230"
+            },
+            "path": "floral/b3f67329d0cc2da5.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "75c17f9249bbb0e7"
+            },
+            "path": "floral/bush2"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "1a76ad1f6c8c9d6d"
+            },
+            "path": "floral/christmas_tree_decorated"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "76d361d8878f30c6"
+            },
+            "path": "ui/messagebox2"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "18ece6ddb1b998a0"
+            },
+            "path": "ui/messagebox2"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "fe72075697f9c686"
+            },
+            "path": "ui/messagebox"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "ee2aec62e6bc85fd"
+            },
+            "path": "ui/messagebox3"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "bae11814be19bef2"
+            },
+            "path": "ui/checker"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "03618e76b6332707"
+            },
+            "path": "ui/checker2"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "b638ec8a742ab8b9"
+            },
+            "path": "ui/checker3"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "e2f1b0563d96595e"
+            },
+            "path": "ui/checker4"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "e92e4201536602c2"
+            },
+            "path": "ui/checker5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "a5b9544b5ba19339"
+            },
+            "path": "title/a5b9544b5ba19339.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "b6bda6e77f9ce5c0"
+            },
+            "path": "title/b6bda6e77f9ce5c0.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "ccf93be8f187dd99"
+            },
+            "path": "title/ccf93be8f187dd99.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "56f2ae2dce112faa"
+            },
+            "path": "title/ccf93be8f187dd99.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "cd49c91691eba194"
+            },
+            "path": "title/cd49c91691eba194.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "2c7aeedb8bf469da"
+            },
+            "path": "title/2c7aeedb8bf469da.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "ef67290205c366bd"
+            },
+            "path": "title/ef67290205c366bd.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "426c452c4ddc8bda"
+            },
+            "path": "title/426c452c4ddc8bda.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "557890dba1e55139"
+            },
+            "path": "title/557890dba1e55139.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "7283ea472801fac9"
+            },
+            "path": "title/7283ea472801fac9.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "09afb767cb89a218"
+            },
+            "path": "title/09afb767cb89a218.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "ca901272fc93270a"
+            },
+            "path": "title/ca901272fc93270a.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "8fd3fda2f87a9596"
+            },
+            "path": "title/8fd3fda2f87a9596.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "cd6208a0174ebce5"
+            },
+            "path": "title/cd6208a0174ebce5.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "5253bb05482bd032"
+            },
+            "path": "title/5253bb05482bd032.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "fc7b05187a29a5c8"
+            },
+            "path": "title/fc7b05187a29a5c8.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "9afc9347d256a7f1"
+            },
+            "path": "title/09afb767cb89a218.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "ddd1223df63523e7"
+            },
+            "path": "title/ddd1223df63523e7.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "310555fdcabc20a5"
+            },
+            "path": "title/310555fdcabc20a5.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "39014d7928d54bb6"
+            },
+            "path": "title/39014d7928d54bb6.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "dc01afddeb290f5a"
+            },
+            "path": "title/dc01afddeb290f5a.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "e396e25e7fd4eca4"
+            },
+            "path": "title/e396e25e7fd4eca4.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "5801e62a08896247"
+            },
+            "path": "title/5801e62a08896247.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "867a64cd226354a2"
+            },
+            "path": "title/867a64cd226354a2.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "a0b6765f82128ad0"
+            },
+            "path": "title/a0b6765f82128ad0.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "c3123f7a5a41db32"
+            },
+            "path": "title/c3123f7a5a41db32.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "557d1ff65314539a"
+            },
+            "path": "title/557d1ff65314539a.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "8855a7c935414ac7"
+            },
+            "path": "title/8855a7c935414ac7.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "e0651a5df15e8eca"
+            },
+            "path": "title/e0651a5df15e8eca.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "53052d4e3291009a"
+            },
+            "path": "title/53052d4e3291009a.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "980fddc3c264d498"
+            },
+            "path": "title/980fddc3c264d498.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "6e6c4d2ac3623368"
+            },
+            "path": "title/6e6c4d2ac3623368.v5"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "48acae38d4deae38"
+            },
+            "path": "title/sign_top_snowy"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "46bee72b859e5c96"
+            },
+            "path": "title/sign_bottom_snowy"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "d392aa02f8234fd2"
+            },
+            "path": "title/play_sign_snowy"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "57633df2120a715a"
+            },
+            "path": "title/htp_sign_snowy"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "4b06a8db0af4ddae"
+            },
+            "path": "ui/messagebox4"
+        }
+    ]
+}
