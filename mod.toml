@@ -3,7 +3,9 @@
 id = "hm64_winter_wonderland"
 version = "1.0.0"
 display_name = "Winter Wonderland"
-description = ""
+description = """Four days of Christmas, from Winter 23 to 26, in a valley that is always covered in snow.
+
+Skate on the village square, find the way to Santa's village, spend Christmas Eve at the church and have a snowball fight with Kent and Stu. A new game starts on Winter 23."""
 short_description = "A snowy Christmas game mode."
 authors = [ "SrBananaMan, HarvestWhisperer" ]
 game_id = "hm64"
@@ -18,7 +20,14 @@ elf_path = "build/mod.elf"
 mod_filename = "hm64_winter_wonderland"
 func_reference_syms_file = "HarvestMoon64RecompSyms/hm64.us.syms.toml"
 data_reference_syms_files = [ "HarvestMoon64RecompSyms/hm64.us.datasyms.toml" ]
-additional_files = []
-
+additional_files = [
+    "textures/rt64.json",
+    "textures/rt64-low-mip-cache.bin",
+    "textures/buildings",
+    "textures/floral",
+    "textures/terrain",
+    "textures/title",
+    "textures/ui"
+]
 
 

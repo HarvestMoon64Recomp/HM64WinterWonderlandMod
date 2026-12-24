@@ -1,0 +1,49 @@
+// Made by tools/make_assets.py
+#ifndef _MOD_LD_SYMBOLS_H_
+#define _MOD_LD_SYMBOLS_H_
+#include_next "ld_symbols.h"
+extern Addr _christmasSegmentRomStart;
+extern Addr _christmasSegmentRomEnd;
+extern Addr _snowballFightSegmentRomStart;
+extern Addr _snowballFightSegmentRomEnd;
+extern Addr _christmasTextSegmentRomStart;
+extern Addr _christmasTextSegmentRomEnd;
+extern Addr _christmasTextIndexSegmentRomStart;
+extern Addr _christmasTextIndexSegmentRomEnd;
+extern Addr _snowballTextSegmentRomStart;
+extern Addr _snowballTextSegmentRomEnd;
+extern Addr _snowballTextIndexSegmentRomStart;
+extern Addr _snowballTextIndexSegmentRomEnd;
+extern Addr _snowballDialogueSegmentRomStart;
+extern Addr _snowballDialogueSegmentRomEnd;
+extern Addr _snowballDialogueIndexSegmentRomStart;
+extern Addr _snowballDialogueIndexSegmentRomEnd;
+extern Addr _santaTextureSegmentRomStart;
+extern Addr _santaTextureSegmentRomEnd;
+extern Addr _santaAssetsIndexSegmentRomStart;
+extern Addr _santaAssetsIndexSegmentRomEnd;
+extern Addr _santaSpritesheetIndexSegmentRomStart;
+extern Addr _santaSpritesheetIndexSegmentRomEnd;
+extern Addr _snowballTextureSegmentRomStart;
+extern Addr _snowballTextureSegmentRomEnd;
+extern Addr _snowballAssetsIndexSegmentRomStart;
+extern Addr _snowballAssetsIndexSegmentRomEnd;
+extern Addr _snowballSpritesheetIndexSegmentRomStart;
+extern Addr _snowballSpritesheetIndexSegmentRomEnd;
+extern Addr _santaTunnelMapSegmentRomStart;
+extern Addr _santaTunnelMapSegmentRomEnd;
+extern Addr _santaVillageMapSegmentRomStart;
+extern Addr _santaVillageMapSegmentRomEnd;
+extern Addr _santaWorkshopMapSegmentRomStart;
+extern Addr _santaWorkshopMapSegmentRomEnd;
+extern Addr _santaHouseMapSegmentRomStart;
+extern Addr _santaHouseMapSegmentRomEnd;
+extern Addr _squareWinterOvalMapSegmentRomStart;
+extern Addr _squareWinterOvalMapSegmentRomEnd;
+extern Addr _santaPortraitsTextureSegmentRomStart;
+extern Addr _santaPortraitsTextureSegmentRomEnd;
+extern Addr _santaPortraitsAssetsIndexSegmentRomStart;
+extern Addr _santaPortraitsAssetsIndexSegmentRomEnd;
+extern Addr _santaPortraitsSpritesheetIndexSegmentRomStart;
+extern Addr _santaPortraitsSpritesheetIndexSegmentRomEnd;
+#endif

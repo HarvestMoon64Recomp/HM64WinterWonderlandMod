@@ -1,0 +1,16 @@
+#ifndef _SANTA_SPRITE_H_
+#define _SANTA_SPRITE_H_
+
+#include "common.h"
+
+extern u16 santaAnimationScripts[];
+
+#define SANTA_ANIMATION_STANDING_DIRECTIONAL             0
+#define SANTA_ANIMATION_WALKING_DIRECTIONAL              8
+#define SANTA_ANIMATION_SACK_STANDING_DIRECTIONAL        16
+#define SANTA_ANIMATION_SACK_WALKING_DIRECTIONAL         24
+#define SANTA_ANIMATION_LAUGHING_DIRECTIONAL             32
+#define SANTA_ANIMATION_WAVING_DIRECTIONAL               40
+#define SANTA_ANIMATION_GIVING_DIRECTIONAL               48
+
+#endif

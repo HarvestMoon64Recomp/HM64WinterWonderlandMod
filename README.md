@@ -4,6 +4,21 @@ A recompilation/modding project for **Harvest Moon 64** using the N64 recompilat
 
 This repository contains the mod source, build files, headers, and configuration needed to build a `.nrm` mod for Harvest Moon 64 Recomp.
 
+### Features!
+
+* **Winter all year**
+* **Christmas** a new game runs from Winter 23 to 26 and then ends. There is an ice rink on the village square, Santa's village behind the harvest sprites' cave, Christmas Eve at the church, Santa's visit, and a snowball fight on the 25th.
+* **Music** Custom song made by SrBananaMan and it is inspired by the winter theme in Magical Melody.
+Christmas comes from [hm64-mod-library](https://github.com/harvestwhisperer/hm64-mod-library)
+
+### Assets
+
+`assets/*.bin`, `src/christmas/assets.s` and `include/ld_symbols.h` are generated. After changing a text, map, sprite or cutscene in the library, make them again:
+
+```sh
+python3 tools/make_assets.py ../../hm64-mod-library
+```
+
 ### Writing mods
 
 This project uses the N64 recomp modding framework. Mods can hook or patch existing game functions with `RECOMP_HOOK`, `RECOMP_HOOK_RETURN`, and `RECOMP_PATCH`.
