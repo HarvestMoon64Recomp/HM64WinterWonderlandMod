@@ -27,7 +27,8 @@ additional_files = [
     "textures/floral",
     "textures/terrain",
     "textures/title",
-    "textures/ui"
+    "textures/ui",
+    "thumb.png"
 ]
 
 
