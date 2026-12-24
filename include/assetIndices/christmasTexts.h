@@ -1,0 +1,164 @@
+#ifndef _CHRISTMAS_TEXTS_H_
+#define _CHRISTMAS_TEXTS_H_
+
+// the bank christmas. No C in here: the skating cutscene includes it too
+
+// things to look at
+#define CHRISTMAS_TEXT_TREE 0
+#define CHRISTMAS_TEXT_SLEIGH 1
+#define CHRISTMAS_TEXT_BENCH 2
+#define CHRISTMAS_TEXT_SACK 3
+#define CHRISTMAS_TEXT_LETTERS 4
+#define CHRISTMAS_TEXT_TOY_SHELVES 5
+#define CHRISTMAS_TEXT_FIRE 6
+#define CHRISTMAS_TEXT_LIST 7
+#define CHRISTMAS_TEXT_PIE 8
+#define CHRISTMAS_TEXT_SMALL_TREE 9
+
+// the elves, one each
+#define CHRISTMAS_TEXT_ELF_1 10
+#define CHRISTMAS_TEXT_ELF_2 11
+#define CHRISTMAS_TEXT_ELF_3 12
+#define CHRISTMAS_TEXT_ELF_4 13
+#define CHRISTMAS_TEXT_ELF_5 14
+#define CHRISTMAS_TEXT_ELF_6 15
+#define CHRISTMAS_TEXT_ELF_SANTA_IS_OUT 16
+
+// Santa
+#define CHRISTMAS_TEXT_SANTA_FIRST 17
+#define CHRISTMAS_TEXT_SANTA_1 18
+#define CHRISTMAS_TEXT_SANTA_2 19
+#define CHRISTMAS_TEXT_SANTA_3 20
+#define CHRISTMAS_TEXT_SANTA_EVE 21
+
+// his present by the bed
+#define CHRISTMAS_TEXT_GIFT 22
+#define CHRISTMAS_TEXT_GIFT_HANDS_FULL 23
+#define CHRISTMAS_TEXT_GIFT_STAYED_UP 24
+
+// the rink: whoever sees the player first, then the skaters of the four days
+#define CHRISTMAS_TEXT_KENT_INVITES 25
+#define CHRISTMAS_TEXT_POPURI_INVITES 26
+#define CHRISTMAS_TEXT_MAYOR_INVITES 27
+#define CHRISTMAS_TEXT_RINK_KENT 28
+#define CHRISTMAS_TEXT_RINK_STU 29
+#define CHRISTMAS_TEXT_RINK_MAY 30
+#define CHRISTMAS_TEXT_RINK_POPURI 31
+#define CHRISTMAS_TEXT_RINK_GRAY 32
+#define CHRISTMAS_TEXT_RINK_KAREN 33
+#define CHRISTMAS_TEXT_RINK_KAI 34
+#define CHRISTMAS_TEXT_RINK_MAYOR_WIFE 35
+#define CHRISTMAS_TEXT_RINK_MAYOR 36
+#define CHRISTMAS_TEXT_RINK_MARIA 37
+#define CHRISTMAS_TEXT_RINK_HARRIS 38
+#define CHRISTMAS_TEXT_RINK_SANTA 39
+#define CHRISTMAS_TEXT_RINK_KENT_AND_SANTA 40
+#define CHRISTMAS_TEXT_RINK_STU_AND_SANTA 41
+
+// Santa's house on Christmas Day
+#define CHRISTMAS_TEXT_DOOR_LOCKED 42
+
+// Christmas Eve in the church, before the concert and after it. The rest is said with the game's own texts
+#define CHRISTMAS_TEXT_EVE_MAYOR 43
+#define CHRISTMAS_TEXT_EVE_MAYOR_AFTER 44
+#define CHRISTMAS_TEXT_EVE_MAYOR_WIFE 45
+#define CHRISTMAS_TEXT_EVE_MAYOR_WIFE_AFTER 46
+#define CHRISTMAS_TEXT_EVE_PASTOR_AFTER 47
+#define CHRISTMAS_TEXT_EVE_KENT 48
+#define CHRISTMAS_TEXT_EVE_KENT_AFTER 49
+#define CHRISTMAS_TEXT_EVE_STU 50
+#define CHRISTMAS_TEXT_EVE_HARRIS 51
+#define CHRISTMAS_TEXT_EVE_HARRIS_AFTER 52
+#define CHRISTMAS_TEXT_EVE_MAY 53
+#define CHRISTMAS_TEXT_EVE_MAY_AFTER 54
+#define CHRISTMAS_TEXT_EVE_RICK 55
+#define CHRISTMAS_TEXT_EVE_RICK_AFTER 56
+#define CHRISTMAS_TEXT_EVE_JEFF 57
+#define CHRISTMAS_TEXT_EVE_JEFF_AFTER 58
+
+// the walk to the rink
+#define CHRISTMAS_TEXT_WALK_MARIA 59
+#define CHRISTMAS_TEXT_WALK_ELLI 60
+#define CHRISTMAS_TEXT_WALK_ANN 61
+
+// Santa's visit
+#define CHRISTMAS_TEXT_VISIT_BUMP 62
+#define CHRISTMAS_TEXT_VISIT_ASLEEP 63
+#define CHRISTMAS_TEXT_VISIT_EMPTY_BED 64
+
+// after the bells, at the rink
+#define CHRISTMAS_TEXT_SLEIGH_MARIA 65
+#define CHRISTMAS_TEXT_SLEIGH_ELLI 66
+#define CHRISTMAS_TEXT_SLEIGH_ANN 67
+
+// the hole in the harvest sprites' cave, at the first press
+#define CHRISTMAS_TEXT_HOLE 68
+
+// the things to look at on other days: the sleigh before Christmas Eve, the rest after it
+#define CHRISTMAS_TEXT_SLEIGH_EARLY 69
+#define CHRISTMAS_TEXT_SLEIGH_AFTER 70
+#define CHRISTMAS_TEXT_BENCH_AFTER 71
+#define CHRISTMAS_TEXT_SACK_AFTER 72
+#define CHRISTMAS_TEXT_LETTERS_AFTER 73
+#define CHRISTMAS_TEXT_TOY_SHELVES_AFTER 74
+
+// the six elves on Winter 25 and 26, in the order of CHRISTMAS_TEXT_ELF_1 to 6
+#define CHRISTMAS_TEXT_ELVES_25 75
+#define CHRISTMAS_TEXT_ELVES_26 81
+
+#define CHRISTMAS_TEXT_SANTA_LIST 87
+#define CHRISTMAS_TEXT_SANTA_AFTER 88
+
+// the villagers: one text for each of the days behind it, in that order
+#define CHRISTMAS_TEXT_MARIA 89                 // 23, 24, 26
+#define CHRISTMAS_TEXT_POPURI 92                // 23, 25, 26
+#define CHRISTMAS_TEXT_ELLI 95                  // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_ANN 99                   // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_KAREN 103                // 23, 26
+#define CHRISTMAS_TEXT_HARRIS 105               // 23, 24, 26
+#define CHRISTMAS_TEXT_GRAY 108                 // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_JEFF 112                 // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_KAI 116                  // 23, 25, 26
+#define CHRISTMAS_TEXT_MAYOR 119                // 23, 24, 26
+#define CHRISTMAS_TEXT_MAYOR_WIFE 122           // 23, 24, 26
+#define CHRISTMAS_TEXT_LILLIA 125               // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_ELLEN 129                // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_DOUG 133                 // 23, 24, 25
+#define CHRISTMAS_TEXT_GOTZ 136                 // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_SASHA 140                // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_POTION_SHOP_DEALER 144   // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_KENT 148                 // 24, 25
+#define CHRISTMAS_TEXT_STU 150                  // 24, 25
+#define CHRISTMAS_TEXT_MIDWIFE 152              // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_MAY 156                  // 24, 25, 26
+#define CHRISTMAS_TEXT_RICK 159                 // 23, 24, 26
+#define CHRISTMAS_TEXT_PASTOR 162               // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_SAIBARA 166              // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_DUKE 170                 // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_CARPENTER_1 174          // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_MASTER_CARPENTER 178     // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_HARVEST_SPRITE_1 182     // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_HARVEST_SPRITE_2 186     // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_HARVEST_SPRITE_3 190     // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_SYDNEY 194               // 23, 24, 25, 26
+#define CHRISTMAS_TEXT_BARLEY 198               // 23, 24, 25, 26
+
+// the end
+#define CHRISTMAS_TEXT_END_DONE 202
+#define CHRISTMAS_TEXT_END_ONE_LEFT 203
+#define CHRISTMAS_TEXT_END_WHO 204
+#define CHRISTMAS_TEXT_END_YOU 205
+#define CHRISTMAS_TEXT_END_CUSHION 206
+#define CHRISTMAS_TEXT_END_ICE 207
+#define CHRISTMAS_TEXT_END_TEN 208
+// if the player has found the hole, and if not
+#define CHRISTMAS_TEXT_END_FOUND 209
+#define CHRISTMAS_TEXT_END_PIE 210
+#define CHRISTMAS_TEXT_END_NOT_FOUND 211
+#define CHRISTMAS_TEXT_END_LIGHT 212
+#define CHRISTMAS_TEXT_END_GOOD_NIGHT 213
+// on black
+#define CHRISTMAS_TEXT_END_CARD 214
+#define CHRISTMAS_TEXT_THE_END 215
+
+#endif

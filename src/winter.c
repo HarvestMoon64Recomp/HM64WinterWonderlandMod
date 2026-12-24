@@ -11,6 +11,8 @@ typedef struct { u32 destination, source, size; } WinterTransfer;
 typedef struct { u16 map, winterMap, first, count; } WinterMap;
 #include "winter_maps.inc"
 extern MapDataAddress mapDataAddresses[MAX_MAP_ADDRESSES];
+// src/christmas/hooks.c gives this map a rink, and another layout with it
+extern MapDataAddress originalSquareWinter;
 
 RECOMP_HOOK_RETURN("dmaMapAssets") void winterMapTextures(void) {
     MapController* controller = &mapControllers[MAIN_MAP_INDEX];
@@ -20,7 +22,7 @@ RECOMP_HOOK_RETURN("dmaMapAssets") void winterMapTextures(void) {
         const WinterMap* entry = &winterMaps[i];
         if (entry->map != map) continue;
         MapDataAddress* normal = &mapDataAddresses[map];
-        MapDataAddress* winter = &mapDataAddresses[entry->winterMap];
+        MapDataAddress* winter = entry->winterMap == SQUARE_WINTER ? &originalSquareWinter : &mapDataAddresses[entry->winterMap];
         if (!(normal->flags & MAP_DATA_ADDRESS_ACTIVE) || !(winter->flags & MAP_DATA_ADDRESS_ACTIVE)) return;
         u32 normalSize = (u32)normal->romEnd - (u32)normal->romStart;
         u32 winterSize = (u32)winter->romEnd - (u32)winter->romStart;

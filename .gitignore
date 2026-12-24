@@ -4,9 +4,12 @@
 *.o
 *.exe
 *.bin
+!/assets/*.bin
 
 build/
 /.vs/
 
 thunderstore/*.nrm
 thunderstore/*.zip
+
+textures.zip

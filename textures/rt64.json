@@ -513,6 +513,20 @@
                 "rt64": "4b06a8db0af4ddae"
             },
             "path": "ui/messagebox4"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "001e8794b42c5df2"
+            },
+            "path": "title/sign_top"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "ea13092fdb9d8d02"
+            },
+            "path": "title/sign_top2"
         }
     ]
 }
